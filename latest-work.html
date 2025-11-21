@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latest Work - SISYA Performance Report</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Poppins", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e2e8f0;
+      }
+      .presentation-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        display: flex;
+        flex-direction: column;
+        background-color: #f8fafc;
+        color: #334155;
+      }
+      .header {
+        background-color: #2563eb;
+        padding: 1.5rem 2.5rem;
+        color: white;
+      }
+      .title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+      }
+      .content {
+        flex: 1;
+        padding: 1.5rem 2.5rem;
+      }
+      .section {
+        margin-bottom: 1.5rem;
+      }
+      .section-title {
+        color: #2563eb;
+        font-weight: 600;
+        margin-bottom: 0.75rem;
+        display: flex;
+        align-items: center;
+      }
+      .section-icon {
+        margin-right: 0.75rem;
+      }
+      .bullet-item {
+        display: flex;
+        margin-bottom: 1rem;
+        align-items: flex-start;
+      }
+      .bullet-icon {
+        color: #2563eb;
+        margin-right: 1rem;
+        margin-top: 0.2rem;
+      }
+      .comparison-section h2 {
+        align-items: center;
+      }
+      .comparison-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.25rem;
+      }
+      .comparison-card {
+        background-color: #ffffff;
+        border-radius: 1rem;
+        padding: 1rem;
+        box-shadow: 0 10px 30px rgba(148, 163, 184, 0.2);
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+      .comparison-title {
+        font-size: 1rem;
+        font-weight: 600;
+        color: #1e293b;
+      }
+      .comparison-pair {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      .comparison-label {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: #475569;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+      .comparison-label.after {
+        color: #2563eb;
+      }
+      .comparison-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 0.75rem;
+        border: 1px solid #e2e8f0;
+      }
+      .footer {
+        background-color: #e2e8f0;
+        padding: 0.75rem 2.5rem;
+        font-size: 0.9rem;
+        color: #64748b;
+        display: flex;
+        justify-content: space-between;
+      }
+      .nav-buttons {
+        position: absolute;
+        top: 50%;
+        left: -88px;
+        right: -88px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+      .nav-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 9999px;
+        border: 2px solid #2563eb;
+        color: #2563eb;
+        background-color: white;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+        transition: background-color 0.2s ease, color 0.2s ease;
+        pointer-events: auto;
+      }
+      .nav-button:hover {
+        background-color: #2563eb;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="presentation-wrapper">
+      <div class="slide-container">
+        <div class="header">
+          <h1 class="title text-3xl">
+            Latest Work <span class="text-xl font-normal ml-2">(Nov 18–20, 2025)</span>
+          </h1>
+        </div>
+        <div class="content">
+          <div class="section">
+            <h2 class="section-title text-xl">
+              <span class="section-icon"
+                ><i class="far fa-calendar-check text-xl"></i
+              ></span>
+              Open Session Fixes
+            </h2>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-paint-brush text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Updated card UI with improved visual hierarchy and accessibility
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-link text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Attached Book Open Session function to all join-live buttons
+                  across the app
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-code-branch text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Logic improvements for handling session state and booking
+                  confirmations
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="section">
+            <h2 class="section-title text-xl">
+              <span class="section-icon"
+                ><i class="fas fa-video text-xl"></i
+              ></span>
+              Video Call Enhancements
+            </h2>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-window-restore text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Implemented foreground popup with answer/decline actions
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-sliders-h text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Improved state management for call lifecycle and background
+                  handling
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-vial text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Completed multi-state testing across different app conditions
+                </p>
+              </div>
+            </div>
+          </div>
+      
+        </div>
+        <div class="footer">
+          <p>SISYA – Master Performance Report</p>
+          <p>Nanaji Gundapu | React Native Developer</p>
+        </div>
+      </div>
+      <div class="nav-buttons">
+        <a
+          class="nav-button"
+          href="phase-5.html"
+          title="Previous slide"
+          data-dir="prev"
+          data-target="phase-5.html"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </a>
+        <a
+          class="nav-button"
+          href="ui-comparison.html"
+          title="Next slide"
+          data-dir="next"
+          data-target="ui-comparison.html"
+        >
+          <i class="fas fa-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function navigate(direction) {
+          const link = document.querySelector(
+            `.nav-button[data-dir="${direction}"]`
+          );
+          if (!link || link.classList.contains("is-disabled")) {
+            return;
+          }
+          const target = link.dataset.target || link.getAttribute("href");
+          if (target && target !== "#") {
+            window.location.href = target;
+          }
+        }
+
+        window.addEventListener("keydown", (event) => {
+          if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            navigate("prev");
+          } else if (event.key === "ArrowRight") {
+            event.preventDefault();
+            navigate("next");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
+

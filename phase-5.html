@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phase 5 - React Native Version Upgrade</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Poppins", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e2e8f0;
+      }
+      .presentation-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        display: flex;
+        flex-direction: column;
+        background-color: #f8fafc;
+        color: #334155;
+      }
+      .header {
+        background-color: #2563eb;
+        padding: 1.5rem 2.5rem;
+        color: white;
+      }
+      .title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+      }
+      .content {
+        flex: 1;
+        padding: 1.5rem 2.5rem;
+      }
+      .bullet-item {
+        display: flex;
+        margin-bottom: 1rem;
+        align-items: flex-start;
+      }
+      .bullet-icon {
+        color: #2563eb;
+        margin-right: 1rem;
+        margin-top: 0.2rem;
+      }
+      .footer {
+        background-color: #e2e8f0;
+        padding: 0.75rem 2.5rem;
+        font-size: 0.9rem;
+        color: #64748b;
+        display: flex;
+        justify-content: space-between;
+      }
+      .version-box {
+        padding: 1rem;
+        border-radius: 0.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 1.2rem;
+        width: 8rem;
+      }
+      .nav-buttons {
+        position: absolute;
+        top: 50%;
+        left: -88px;
+        right: -88px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+      .nav-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 9999px;
+        border: 2px solid #2563eb;
+        color: #2563eb;
+        background-color: white;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+        transition: background-color 0.2s ease, color 0.2s ease;
+        pointer-events: auto;
+      }
+      .nav-button:hover {
+        background-color: #2563eb;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="presentation-wrapper">
+      <div class="slide-container">
+        <div class="header">
+          <h1 class="title text-3xl">
+            Phase 5 — React Native Version Upgrade (Nov 2025)
+          </h1>
+        </div>
+        <div class="content">
+          <div class="flex justify-center items-center mb-6 mt-2">
+            <div class="version-box bg-gray-200 text-gray-700 mr-6">
+              RN 0.74
+            </div>
+            <div class="mx-4">
+              <i class="fas fa-arrow-right text-4xl text-blue-500"></i>
+            </div>
+            <div class="version-box bg-blue-500 text-white ml-6">
+              RN 0.82.1
+            </div>
+          </div>
+          <div class="mb-6">
+            <h2
+              class="text-xl font-semibold mb-3 text-blue-700 border-b border-blue-200 pb-2"
+            >
+              Upgrade Completed
+            </h2>
+            <div class="grid grid-cols-2 gap-x-6">
+              <div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-angle-right text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">Updated Gradle, Kotlin, Hermes</p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-angle-right text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">Migrated 15+ libraries</p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-angle-right text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">Fixed Reanimated issues</p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-angle-right text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">Resolved screens/navigation errors</p>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-angle-right text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">Removed deprecated libraries</p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-angle-right text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">Reconfigured entrypoint</p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-angle-right text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">Fixed build, cache, Metro issues</p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-angle-right text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">upgraed with needed 16kb size for playstore</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mb-6">
+            <h2
+              class="text-xl font-semibold mb-3 text-blue-700 border-b border-blue-200 pb-2"
+            >
+              Post-Upgrade Testing
+            </h2>
+            <div class="flex flex-wrap justify-center">
+              <div class="flex items-center mx-5 my-2">
+                <i class="fas fa-check-circle text-green-500 mr-2 text-xl"></i>
+                <p class="text-base">Full app testing</p>
+              </div>
+              <div class="flex items-center mx-5 my-2">
+                <i class="fas fa-check-circle text-green-500 mr-2 text-xl"></i>
+                <p class="text-base">Firebase messaging</p>
+              </div>
+              <div class="flex items-center mx-5 my-2">
+                <i class="fas fa-check-circle text-green-500 mr-2 text-xl"></i>
+                <p class="text-base">Video calls</p>
+              </div>
+              <div class="flex items-center mx-5 my-2">
+                <i class="fas fa-check-circle text-green-500 mr-2 text-xl"></i>
+                <p class="text-base">Live Classroom</p>
+              </div>
+              <div class="flex items-center mx-5 my-2">
+                <i class="fas fa-check-circle text-green-500 mr-2 text-xl"></i>
+                <p class="text-base">Navigation</p>
+              </div>
+              <div class="flex items-center mx-5 my-2">
+                <i class="fas fa-check-circle text-green-500 mr-2 text-xl"></i>
+                <p class="text-base">Authentication</p>
+              </div>
+            </div>
+          </div>
+          <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-500">
+            <h2 class="text-xl font-semibold mb-2 text-blue-700">Outcome:</h2>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-star text-xl"></i>
+              </div>
+              <div>
+                <p class="text-base">
+                  The app now runs on a modern React Native foundation with
+                  improved performance, enhanced stability, and future
+                  scalability.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 flex justify-center">
+            <div class="flex items-center mx-4">
+              <i class="fab fa-react text-3xl text-blue-500 mr-2"></i>
+              <p class="text-sm">React Native</p>
+            </div>
+            <div class="flex items-center mx-4">
+              <i class="fas fa-mobile-alt text-3xl text-gray-700 mr-2"></i>
+              <p class="text-sm">0.82.1</p>
+            </div>
+            <div class="flex items-center mx-4">
+              <i class="fas fa-code-branch text-3xl text-green-600 mr-2"></i>
+              <p class="text-sm">Hermes</p>
+            </div>
+          </div>
+        </div>
+        <div class="footer">
+          <p>SISYA – Master Performance Report</p>
+          <p>Nanaji Gundapu | React Native Developer</p>
+        </div>
+      </div>
+      <div class="nav-buttons">
+        <a
+          class="nav-button"
+          href="phase-4.html"
+          title="Previous slide"
+          data-dir="prev"
+          data-target="phase-4.html"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </a>
+        <a
+          class="nav-button"
+          href="latest-work.html"
+          title="Next slide"
+          data-dir="next"
+          data-target="latest-work.html"
+        >
+          <i class="fas fa-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function navigate(direction) {
+          const link = document.querySelector(
+            `.nav-button[data-dir="${direction}"]`
+          );
+          if (!link || link.classList.contains("is-disabled")) {
+            return;
+          }
+          const target = link.dataset.target || link.getAttribute("href");
+          if (target && target !== "#") {
+            window.location.href = target;
+          }
+        }
+
+        window.addEventListener("keydown", (event) => {
+          if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            navigate("prev");
+          } else if (event.key === "ArrowRight") {
+            event.preventDefault();
+            navigate("next");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
+

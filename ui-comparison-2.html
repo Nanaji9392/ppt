@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI Revamp Comparisons (Profile/Parent)</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Poppins", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e2e8f0;
+      }
+      .presentation-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        display: flex;
+        flex-direction: column;
+        background-color: #f8fafc;
+        color: #334155;
+      }
+      .header {
+        background-color: #2563eb;
+        padding: 1.5rem 2.5rem;
+        color: white;
+      }
+      .title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+      }
+      .content {
+        flex: 1;
+        padding: 1.5rem 2.5rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+      }
+      .comparison-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.25rem;
+      }
+      .comparison-card {
+        background-color: #ffffff;
+        border-radius: 1rem;
+        padding: 1rem;
+        box-shadow: 0 10px 30px rgba(148, 163, 184, 0.25);
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      .comparison-title {
+        font-size: 1rem;
+        font-weight: 600;
+        color: #0f172a;
+      }
+      .comparison-row {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+        align-items: center;
+      }
+      .comparison-pair {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+      }
+      .comparison-label {
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: #475569;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+      .comparison-label.after {
+        color: #2563eb;
+      }
+      .comparison-card img {
+        width: 100%;
+        height: 500px;
+        object-fit: contain;
+        background-color: #f8fafc;
+        border-radius: 0.75rem;
+        border: 1px solid #e2e8f0;
+        padding: 0.35rem;
+      }
+      .nav-buttons {
+        position: absolute;
+        top: 50%;
+        left: -88px;
+        right: -88px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+      .nav-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 9999px;
+        border: 2px solid #2563eb;
+        color: #2563eb;
+        background-color: white;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+        transition: background-color 0.2s ease, color 0.2s ease;
+        pointer-events: auto;
+      }
+      .nav-button:hover {
+        background-color: #2563eb;
+        color: #ffffff;
+      }
+      .footer {
+        background-color: #e2e8f0;
+        padding: 0.75rem 2.5rem;
+        font-size: 0.9rem;
+        color: #64748b;
+        display: flex;
+        justify-content: space-between;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="presentation-wrapper">
+      <div class="slide-container">
+        <div class="header">
+          <h1 class="title text-3xl">Initial vs New Experience (Part 2)</h1>
+          <p class="subtitle">
+            Continuation of the before/after comparisons for profile and parent
+            workflows.
+          </p>
+        </div>
+        <div class="content">
+          <div class="comparison-grid">
+            <div class="comparison-card">
+              <p class="comparison-title">Profile Area</p>
+              <div class="comparison-row">
+                <div class="comparison-pair">
+                  <p class="comparison-label">Before</p>
+                  <img src="images/oldprofile.jpeg" alt="Legacy profile screen" />
+                </div>
+                <div class="comparison-pair">
+                  <p class="comparison-label after">After</p>
+                  <img
+                    src="images/profilenew.jpeg"
+                    alt="Updated profile screen"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="comparison-card">
+              <p class="comparison-title">Parent Dashboard</p>
+              <div class="comparison-row">
+                <div class="comparison-pair">
+                  <p class="comparison-label">Before</p>
+                  <img src="images/oldparent.jpeg" alt="Old parent dashboard" />
+                </div>
+                <div class="comparison-pair">
+                  <p class="comparison-label after">After</p>
+                  <img
+                    src="images/parentnewscreen.jpeg"
+                    alt="New parent dashboard"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer">
+          <p>SISYA – Master Performance Report</p>
+          <p>Nanaji Gundapu | React Native Developer</p>
+        </div>
+      </div>
+      <div class="nav-buttons">
+        <a
+          class="nav-button"
+          href="ui-comparison.html"
+          title="Previous slide"
+          data-dir="prev"
+          data-target="ui-comparison.html"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </a>
+        <a
+          class="nav-button"
+          href="overall-impact.html"
+          title="Next slide"
+          data-dir="next"
+          data-target="overall-impact.html"
+        >
+          <i class="fas fa-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function navigate(direction) {
+          const link = document.querySelector(
+            `.nav-button[data-dir="${direction}"]`
+          );
+          if (!link || link.classList.contains("is-disabled")) {
+            return;
+          }
+          const target = link.dataset.target || link.getAttribute("href");
+          if (target && target !== "#") {
+            window.location.href = target;
+          }
+        }
+
+        window.addEventListener("keydown", (event) => {
+          if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            navigate("prev");
+          } else if (event.key === "ArrowRight") {
+            event.preventDefault();
+            navigate("next");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
+

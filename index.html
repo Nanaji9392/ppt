@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SISYA – Master Performance Report</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Poppins", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e2e8f0;
+      }
+      .presentation-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        display: flex;
+        flex-direction: column;
+        background-color: #f8fafc;
+        color: #334155;
+        position: relative;
+      }
+      .header-accent {
+        height: 8px;
+        background-color: #2563eb;
+        width: 100%;
+      }
+      .title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+        color: #1e40af;
+      }
+      .subtitle {
+        font-family: "Poppins", sans-serif;
+        color: #475569;
+      }
+      .employee-card {
+        background-color: #ffffff;
+        border-left: 5px solid #2563eb;
+      }
+      .accent-box {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 160px;
+        background-color: #2563eb;
+        z-index: 0;
+      }
+      .content {
+        z-index: 1;
+        flex: 1;
+      }
+      .nav-buttons {
+        position: absolute;
+        top: 50%;
+        left: -88px;
+        right: -88px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+      .nav-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 9999px;
+        border: 2px solid #2563eb;
+        color: #2563eb;
+        background-color: white;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+        transition: background-color 0.2s ease, color 0.2s ease;
+        pointer-events: auto;
+      }
+      .nav-button:hover {
+        background-color: #2563eb;
+        color: #ffffff;
+      }
+      .nav-button.is-disabled {
+        opacity: 0.4;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="presentation-wrapper">
+      <div class="slide-container">
+        <div class="header-accent"></div>
+        <div class="content flex flex-col items-center justify-center px-16 py-12">
+          <div class="mb-6">
+            <div class="text-4xl font-bold text-blue-600">
+              <i class="fas fa-graduation-cap mr-2"></i>SISYA
+            </div>
+          </div>
+          <div class="text-center mb-16">
+            <h1 class="title text-5xl mb-3">PERFORMANCE REPORT</h1>
+            <p class="subtitle text-xl">
+              Duration: July 21, 2025 – November 20, 2025
+            </p>
+          </div>
+          <div
+            class="employee-card shadow-lg rounded-lg p-8 w-4/5 max-w-3xl mb-16"
+          >
+            <div class="flex items-center mb-4">
+              <div class="bg-blue-100 rounded-full p-4 mr-5">
+                <i class="fas fa-user text-blue-600 text-2xl"></i>
+              </div>
+              <div>
+                <h2 class="text-3xl font-bold text-gray-800">Nanaji Gundapu</h2>
+                <p class="text-xl text-blue-600 font-medium">
+                  React Native Developer
+                </p>
+              </div>
+            </div>
+            <div class="mt-6">
+              <p class="text-lg text-gray-600">
+                End-to-end app revamp, live classroom enhancements, payment gateway integration, parent dashboard, video calling
+                migration, website, and React Native upgrade ,student home screen, doubts, profile,.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="accent-box flex justify-end items-center px-12">
+          <p class="text-white text-xl font-medium z-10">
+            Professional Performance Assessment
+          </p>
+        </div>
+      </div>
+      <div class="nav-buttons">
+        <a
+          class="nav-button is-disabled"
+          aria-disabled="true"
+          href="#"
+          data-dir="prev"
+          data-target=""
+        >
+          <i class="fas fa-chevron-left"></i>
+        </a>
+        <a class="nav-button" href="introduction.html" data-dir="next" data-target="introduction.html">
+          <i class="fas fa-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function navigate(direction) {
+          const link = document.querySelector(
+            `.nav-button[data-dir="${direction}"]`
+          );
+          if (!link || link.classList.contains("is-disabled")) {
+            return;
+          }
+          const target = link.dataset.target || link.getAttribute("href");
+          if (target && target !== "#") {
+            window.location.href = target;
+          }
+        }
+
+        window.addEventListener("keydown", (event) => {
+          if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            navigate("prev");
+          } else if (event.key === "ArrowRight") {
+            event.preventDefault();
+            navigate("next");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
+

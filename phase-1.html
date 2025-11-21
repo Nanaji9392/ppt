@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phase 1 - Initial App Revamp - SISYA Performance Report</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Poppins", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e2e8f0;
+      }
+      .presentation-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        display: flex;
+        flex-direction: column;
+        background-color: #f8fafc;
+        color: #334155;
+      }
+      .header {
+        background-color: #2563eb;
+        padding: 1.5rem 2.5rem;
+        color: white;
+      }
+      .title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+      }
+      .content {
+        flex: 1;
+        padding: 2rem 3rem;
+      }
+      .bullet-item {
+        display: flex;
+        margin-bottom: 1.25rem;
+        align-items: flex-start;
+      }
+      .bullet-icon {
+        color: #2563eb;
+        margin-right: 1rem;
+        margin-top: 0.2rem;
+      }
+      .footer {
+        background-color: #e2e8f0;
+        padding: 0.75rem 2.5rem;
+        font-size: 0.9rem;
+        color: #64748b;
+        display: flex;
+        justify-content: space-between;
+      }
+      .section-title {
+        color: #2563eb;
+        font-weight: 600;
+        margin-bottom: 0.75rem;
+        font-family: "Montserrat", sans-serif;
+      }
+      .nav-buttons {
+        position: absolute;
+        top: 50%;
+        left: -88px;
+        right: -88px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+      .nav-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 9999px;
+        border: 2px solid #2563eb;
+        color: #2563eb;
+        background-color: white;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+        transition: background-color 0.2s ease, color 0.2s ease;
+        pointer-events: auto;
+      }
+      .nav-button:hover {
+        background-color: #2563eb;
+        color: #ffffff;
+      }
+      .nav-button.is-disabled {
+        opacity: 0.4;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="presentation-wrapper">
+      <div class="slide-container">
+        <div class="header">
+          <h1 class="title text-3xl">
+            Phase 1 — Initial App Revamp
+            <span class="text-xl font-normal ml-2">(Jul–Aug 2025, RN 0.74)</span>
+          </h1>
+        </div>
+        <div class="content">
+          <div class="grid grid-cols-2 gap-8">
+            <div>
+              <h3 class="section-title text-xl">Student App Redesigns</h3>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-mobile-alt text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Onboarding screens, Login &amp; OTP, Student Dashboard with
+                    banners and animations
+                  </p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-book-open text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Courses Page (syllabus, chapters), Course Details Page
+                    (reviews, ratings, purchase)
+                  </p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-comment-dots text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Profile Screen, Ask Doubts Screen, Chat Screens with keyboard
+                    handling
+                  </p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-tasks text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Homework &amp; Tests with LaTeX rendering, Live Classroom and
+                    Video Class fixes
+                  </p>
+                </div>
+              </div>
+              <h3 class="section-title text-xl mt-6">Parent App Fixes</h3>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-users text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Parent Dashboard UI fixes and animations
+                  </p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-chart-line text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Courses Section, Performance Screen, Attendance &amp; Report
+                    Cards
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h3 class="section-title text-xl">Backend API Integrations</h3>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-user-tie text-xl"></i>
+                </div>
+
+                <div>
+                  <p class="text-base">Entire app and website api integration</p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-graduation-cap text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-base">Courses (Grade, Syllabus, Chapters)</p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-credit-card text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-base">Payment API, Parent dashboard API</p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-comments text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-base">Chat &amp; Doubts backend, Notification UI</p>
+                </div>
+              </div>
+              <h3 class="section-title text-xl mt-6">UX &amp; Performance</h3>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-route text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Fixed navigation loops and improved overall app flow
+                  </p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-keyboard text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-base">Enhanced keyboard UX across input screens</p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-paint-brush text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Implemented consistent design system across all screens
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-6 flex justify-center items-center">
+            <div class="flex items-center justify-center space-x-4">
+              <div class="bg-blue-100 p-3 rounded-lg">
+                <i class="fas fa-mobile-alt text-3xl text-blue-500"></i>
+              </div>
+              <i class="fas fa-arrow-right text-gray-400"></i>
+              <div class="bg-blue-100 p-3 rounded-lg">
+                <i class="fas fa-server text-3xl text-blue-500"></i>
+              </div>
+              <i class="fas fa-arrow-right text-gray-400"></i>
+              <div class="bg-blue-100 p-3 rounded-lg">
+                <i class="fas fa-paint-brush text-3xl text-blue-500"></i>
+              </div>
+              <i class="fas fa-arrow-right text-gray-400"></i>
+              <div class="bg-blue-100 p-3 rounded-lg">
+                <i class="fas fa-rocket text-3xl text-blue-500"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer">
+          <p>SISYA – Master Performance Report</p>
+          <p>Nanaji Gundapu | React Native Developer</p>
+        </div>
+      </div>
+      <div class="nav-buttons">
+        <a
+          class="nav-button"
+          href="timeline.html"
+          title="Previous slide"
+          data-dir="prev"
+          data-target="timeline.html"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </a>
+        <a
+          class="nav-button"
+          href="phase-2.html"
+          title="Next slide"
+          data-dir="next"
+          data-target="phase-2.html"
+        >
+          <i class="fas fa-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function navigate(direction) {
+          const link = document.querySelector(
+            `.nav-button[data-dir="${direction}"]`
+          );
+          if (!link || link.classList.contains("is-disabled")) {
+            return;
+          }
+          const target = link.dataset.target || link.getAttribute("href");
+          if (target && target !== "#") {
+            window.location.href = target;
+          }
+        }
+
+        window.addEventListener("keydown", (event) => {
+          if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            navigate("prev");
+          } else if (event.key === "ArrowRight") {
+            event.preventDefault();
+            navigate("next");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
+

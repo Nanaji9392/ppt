@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phase 2 - Live Classroom Enhancement</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Poppins", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e2e8f0;
+      }
+      .presentation-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        display: flex;
+        flex-direction: column;
+        background-color: #f8fafc;
+        color: #334155;
+      }
+      .header {
+        background-color: #2563eb;
+        padding: 1.5rem 2.5rem;
+        color: white;
+      }
+      .title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+      }
+      .content {
+        flex: 1;
+        padding: 1.5rem 2.5rem;
+      }
+      .bullet-item {
+        display: flex;
+        margin-bottom: 1rem;
+        align-items: flex-start;
+      }
+      .bullet-icon {
+        color: #2563eb;
+        margin-right: 1rem;
+        margin-top: 0.2rem;
+      }
+      .footer {
+        background-color: #e2e8f0;
+        padding: 0.75rem 2.5rem;
+        font-size: 0.9rem;
+        color: #64748b;
+        display: flex;
+        justify-content: space-between;
+      }
+      .feature-section {
+        margin-bottom: 1.25rem;
+      }
+      .feature-title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        color: #2563eb;
+        margin-bottom: 0.75rem;
+      }
+      .feature-list {
+        display: flex;
+        flex-wrap: wrap;
+      }
+      .feature-item {
+        width: 50%;
+        display: flex;
+        align-items: center;
+        margin-bottom: 0.35rem;
+      }
+      .feature-icon {
+        color: #2563eb;
+        margin-right: 0.5rem;
+      }
+      .nav-buttons {
+        position: absolute;
+        top: 50%;
+        left: -88px;
+        right: -88px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+      .nav-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 9999px;
+        border: 2px solid #2563eb;
+        color: #2563eb;
+        background-color: white;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+        transition: background-color 0.2s ease, color 0.2s ease;
+        pointer-events: auto;
+      }
+      .nav-button:hover {
+        background-color: #2563eb;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="presentation-wrapper">
+      <div class="slide-container">
+        <div class="header">
+          <h1 class="title text-3xl">
+            Phase 2 — Live Classroom Enhancement (Aug–Sep 2025)
+          </h1>
+        </div>
+        <div class="content">
+          <div class="feature-section">
+            <h2 class="feature-title text-xl">
+              <i class="fas fa-paint-brush mr-2"></i>Redesigns
+            </h2>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-th text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Created new layout for video grid, chat open/close panel,
+                  student preview &amp; grid scroll
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-desktop text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Improved status bar, screen share UI, join/leave logs,
+                  attendance tracking
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-sync-alt text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Implemented rejoin counter &amp; filters (Today, This Week,
+                  Month)
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="feature-section">
+            <h2 class="feature-title text-xl">
+              <i class="fas fa-puzzle-piece mr-2"></i>Interactive Features Added
+            </h2>
+            <div class="feature-list">
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-question-circle"></i>
+                </div>
+                <p>Quiz &amp; teacher controls</p>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-bullhorn"></i>
+                </div>
+                <p>Shoutout popups</p>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-shopping-cart"></i>
+                </div>
+                <p>Buy Now CTA</p>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-trophy"></i>
+                </div>
+                <p>Leaderboard</p>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-chart-line"></i>
+                </div>
+                <p>Performance highlights</p>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-shield-alt"></i>
+                </div>
+                <p>Abusive word detection</p>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-volume-mute"></i>
+                </div>
+                <p>Slow mode mute</p>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-microphone-slash"></i>
+                </div>
+                <p>Global mute</p>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-smile"></i>
+                </div>
+                <p>Emoji reactions</p>
+              </div>
+            </div>
+          </div>
+          <div class="feature-section">
+            <h2 class="feature-title text-xl">
+              <i class="fas fa-plug mr-2"></i>Socket Stabilization
+            </h2>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-wrench text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Fixed socket disconnect issues in AI chat / Doubts module
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-exchange-alt text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Fixed student-to-teacher signaling for better communication
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-stream text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Improved stream handlers for more reliable video connections
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="flex justify-center mt-2">
+            <div class="bg-blue-50 rounded-lg p-4 flex items-center space-x-6">
+              <div class="flex flex-col items-center">
+                <i class="fas fa-chalkboard-teacher text-4xl text-blue-600 mb-2"></i>
+                <p class="text-sm">Teacher View</p>
+              </div>
+              <div class="flex flex-col items-center">
+                <i class="fas fa-video text-4xl text-green-600 mb-2"></i>
+                <p class="text-sm">Video Grid</p>
+              </div>
+              <div class="flex flex-col items-center">
+                <i class="fas fa-comments text-4xl text-yellow-500 mb-2"></i>
+                <p class="text-sm">Chat Panel</p>
+              </div>
+              <div class="flex flex-col items-center">
+                <i class="fas fa-chart-bar text-4xl text-purple-600 mb-2"></i>
+                <p class="text-sm">Interactive Tools</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer">
+          <p>SISYA – Master Performance Report</p>
+          <p>Nanaji Gundapu | React Native Developer</p>
+        </div>
+      </div>
+      <div class="nav-buttons">
+        <a
+          class="nav-button"
+          href="phase-1.html"
+          title="Previous slide"
+          data-dir="prev"
+          data-target="phase-1.html"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </a>
+        <a
+          class="nav-button"
+          href="phase-3.html"
+          title="Next slide"
+          data-dir="next"
+          data-target="phase-3.html"
+        >
+          <i class="fas fa-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function navigate(direction) {
+          const link = document.querySelector(
+            `.nav-button[data-dir="${direction}"]`
+          );
+          if (!link || link.classList.contains("is-disabled")) {
+            return;
+          }
+          const target = link.dataset.target || link.getAttribute("href");
+          if (target && target !== "#") {
+            window.location.href = target;
+          }
+        }
+
+        window.addEventListener("keydown", (event) => {
+          if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            navigate("prev");
+          } else if (event.key === "ArrowRight") {
+            event.preventDefault();
+            navigate("next");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
+

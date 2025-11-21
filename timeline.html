@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timeline &amp; Scope - SISYA Performance Report</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Poppins", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e2e8f0;
+      }
+      .presentation-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        display: flex;
+        flex-direction: column;
+        background-color: #f8fafc;
+        color: #334155;
+      }
+      .header {
+        background-color: #2563eb;
+        padding: 1.5rem 2.5rem;
+        color: white;
+      }
+      .title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+      }
+      .content {
+        flex: 1;
+        padding: 2rem 3rem;
+      }
+      .bullet-item {
+        display: flex;
+        margin-bottom: 1.25rem;
+        align-items: flex-start;
+      }
+      .bullet-icon {
+        color: #2563eb;
+        margin-right: 1rem;
+        margin-top: 0.2rem;
+      }
+      .footer {
+        background-color: #e2e8f0;
+        padding: 0.75rem 2.5rem;
+        font-size: 0.9rem;
+        color: #64748b;
+        display: flex;
+        justify-content: space-between;
+      }
+      .section-title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        color: #1e40af;
+        margin-bottom: 0.75rem;
+      }
+      .timeline-phase {
+        font-weight: 500;
+      }
+      .nav-buttons {
+        position: absolute;
+        top: 50%;
+        left: -88px;
+        right: -88px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+      .nav-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 9999px;
+        border: 2px solid #2563eb;
+        color: #2563eb;
+        background-color: white;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+        transition: background-color 0.2s ease, color 0.2s ease;
+        pointer-events: auto;
+      }
+      .nav-button:hover {
+        background-color: #2563eb;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="presentation-wrapper">
+      <div class="slide-container">
+        <div class="header">
+          <h1 class="title text-3xl">Timeline &amp; Scope</h1>
+        </div>
+        <div class="content">
+          <div class="mb-8">
+            <h2 class="section-title text-xl">Project Phases</h2>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-calendar-alt text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  <span class="timeline-phase">Jul–Aug:</span> Phase 1 — Initial
+                  App Revamp (RN 0.74)
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-calendar-alt text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  <span class="timeline-phase">Aug–Sep:</span> Phase 2 — Live
+                  Classroom Enhancement
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-calendar-alt text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  <span class="timeline-phase">Sep–Oct:</span> Phase 3 — Feature
+                  Migrations &amp; Testing
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-calendar-alt text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  <span class="timeline-phase">Oct–Nov:</span> Phase 4 —
+                  Complete Website Development
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-calendar-alt text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  <span class="timeline-phase">Nov:</span> Phase 5 — RN Version
+                  Upgrade (0.82.1)
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-calendar-alt text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  <span class="timeline-phase">Nov 18–20:</span> Latest fixes and
+                  enhancements
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="mb-8">
+            <h2 class="section-title text-xl">Platforms Covered</h2>
+            <div class="flex flex-wrap">
+              <div class="w-1/3 mb-4">
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-mobile-alt text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-lg">Mobile (React Native)</p>
+                  </div>
+                </div>
+              </div>
+              <div class="w-1/3 mb-4">
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-globe text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-lg">Web (Next.js)</p>
+                  </div>
+                </div>
+              </div>
+              <div class="w-1/3 mb-4">
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-video text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-lg">Real-time (Mediasoup, Sockets)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h2 class="section-title text-xl">Focus Areas</h2>
+            <div class="flex flex-wrap">
+              <div class="w-1/4 mb-4">
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-tachometer-alt text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-lg">Performance</p>
+                  </div>
+                </div>
+              </div>
+              <div class="w-1/4 mb-4">
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-shield-alt text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-lg">Reliability</p>
+                  </div>
+                </div>
+              </div>
+              <div class="w-1/4 mb-4">
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-users text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-lg">Engagement</p>
+                  </div>
+                </div>
+              </div>
+              <div class="w-1/4 mb-4">
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-chart-line text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="text-lg">Conversions</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer">
+          <p>SISYA – Master Performance Report</p>
+          <p>Nanaji Gundapu | React Native Developer</p>
+        </div>
+      </div>
+      <div class="nav-buttons">
+        <a
+          class="nav-button"
+          href="introduction.html"
+          title="Previous slide"
+          data-dir="prev"
+          data-target="introduction.html"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </a>
+        <a
+          class="nav-button"
+          href="phase-1.html"
+          title="Next slide"
+          data-dir="next"
+          data-target="phase-1.html"
+        >
+          <i class="fas fa-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function navigate(direction) {
+          const link = document.querySelector(
+            `.nav-button[data-dir="${direction}"]`
+          );
+          if (!link || link.classList.contains("is-disabled")) {
+            return;
+          }
+          const target = link.dataset.target || link.getAttribute("href");
+          if (target && target !== "#") {
+            window.location.href = target;
+          }
+        }
+
+        window.addEventListener("keydown", (event) => {
+          if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            navigate("prev");
+          } else if (event.key === "ArrowRight") {
+            event.preventDefault();
+            navigate("next");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
+

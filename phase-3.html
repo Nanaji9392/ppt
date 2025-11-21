@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phase 3 - Feature Migrations &amp; Testing</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Poppins", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e2e8f0;
+      }
+      .presentation-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        display: flex;
+        flex-direction: column;
+        background-color: #f8fafc;
+        color: #334155;
+      }
+      .header {
+        background-color: #2563eb;
+        padding: 1.5rem 2.5rem;
+        color: white;
+      }
+      .title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+      }
+      .content {
+        flex: 1;
+        padding: 2rem 3rem;
+      }
+      .bullet-item {
+        display: flex;
+        margin-bottom: 1.25rem;
+        align-items: flex-start;
+      }
+      .bullet-icon {
+        color: #2563eb;
+        margin-right: 1rem;
+        margin-top: 0.2rem;
+      }
+      .section-title {
+        color: #2563eb;
+        font-weight: 600;
+        font-size: 1.25rem;
+        margin-bottom: 0.75rem;
+        font-family: "Montserrat", sans-serif;
+      }
+      .footer {
+        background-color: #e2e8f0;
+        padding: 0.75rem 2.5rem;
+        font-size: 0.9rem;
+        color: #64748b;
+        display: flex;
+        justify-content: space-between;
+      }
+      .nav-buttons {
+        position: absolute;
+        top: 50%;
+        left: -88px;
+        right: -88px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+      .nav-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 9999px;
+        border: 2px solid #2563eb;
+        color: #2563eb;
+        background-color: white;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+        transition: background-color 0.2s ease, color 0.2s ease;
+        pointer-events: auto;
+      }
+      .nav-button:hover {
+        background-color: #2563eb;
+        color: #ffffff;
+      }
+      .info-banner {
+        background-color: #eff6ff;
+        border-left: 4px solid #3b82f6;
+        padding: 0.75rem;
+        border-radius: 0.5rem;
+        width: 80%;
+        margin: 0 auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="presentation-wrapper">
+      <div class="slide-container">
+        <div class="header">
+          <h1 class="title text-3xl">
+            Phase 3 — Feature Migrations &amp; Testing (Sep–Oct 2025)
+          </h1>
+        </div>
+        <div class="content">
+          <div class="mb-6">
+            <h2 class="section-title">Zego → Mediasoup Migration</h2>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-exchange-alt text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Core migration: removed Zego, added Mediasoup client,
+                  implemented call signaling sockets
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-video text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Stream improvements: fixed local video preview, stream
+                  consuming issues, added retry strategy
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-mobile-alt text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Enhanced mobile experience: background &amp; kill-state call
+                  handling, custom foreground call popup, corrected video call
+                  lifecycle, routed audio to speaker mode
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="mb-6">
+            <h2 class="section-title">Open Session Feature</h2>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-calendar-alt text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  UI components: added Open Session card on Dashboard, created
+                  details page, implemented booking flow
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-history text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Session management: watch previous sessions, calendar reminder
+                  logic, sticky headers &amp; responsive layout
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="mb-6">
+            <h2 class="section-title">Testing &amp; Stabilization</h2>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-check-circle text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  App-wide testing on Android + iOS platforms
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-bug text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Fixed UI inconsistencies and Parent screens performance issues
+                </p>
+              </div>
+            </div>
+            <div class="bullet-item">
+              <div class="bullet-icon">
+                <i class="fas fa-chart-line text-xl"></i>
+              </div>
+              <div>
+                <p class="text-lg">
+                  Course Report enhancements: attendance, rejoin logs, filtering
+                  capabilities
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 flex justify-center">
+            <div class="info-banner text-sm text-blue-700">
+              <i class="fas fa-info-circle mr-2"></i>Migration to Mediasoup
+              represented a major technical milestone, significantly improving
+              call reliability and reducing server costs while enhancing user
+              experience.
+            </div>
+          </div>
+        </div>
+        <div class="footer">
+          <p>SISYA – Master Performance Report</p>
+          <p>Nanaji Gundapu | React Native Developer</p>
+        </div>
+      </div>
+      <div class="nav-buttons">
+        <a
+          class="nav-button"
+          href="phase-2.html"
+          title="Previous slide"
+          data-dir="prev"
+          data-target="phase-2.html"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </a>
+        <a
+          class="nav-button"
+          href="phase-4.html"
+          title="Next slide"
+          data-dir="next"
+          data-target="phase-4.html"
+        >
+          <i class="fas fa-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function navigate(direction) {
+          const link = document.querySelector(
+            `.nav-button[data-dir="${direction}"]`
+          );
+          if (!link || link.classList.contains("is-disabled")) {
+            return;
+          }
+          const target = link.dataset.target || link.getAttribute("href");
+          if (target && target !== "#") {
+            window.location.href = target;
+          }
+        }
+
+        window.addEventListener("keydown", (event) => {
+          if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            navigate("prev");
+          } else if (event.key === "ArrowRight") {
+            event.preventDefault();
+            navigate("next");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
+

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Overall Impact - SISYA Performance Report</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Poppins", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e2e8f0;
+      }
+      .presentation-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        display: flex;
+        flex-direction: column;
+        background-color: #f8fafc;
+        color: #334155;
+      }
+      .header {
+        background-color: #2563eb;
+        padding: 1.5rem 2.5rem;
+        color: white;
+      }
+      .title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+      }
+      .content {
+        flex: 1;
+        padding: 2rem 3rem;
+      }
+      .column {
+        flex: 1;
+        padding: 0 1rem;
+      }
+      .column-title {
+        color: #2563eb;
+        font-weight: 600;
+        font-family: "Montserrat", sans-serif;
+        border-bottom: 2px solid #2563eb;
+        padding-bottom: 0.5rem;
+        margin-bottom: 1.5rem;
+      }
+      .bullet-item {
+        display: flex;
+        margin-bottom: 1rem;
+        align-items: flex-start;
+      }
+      .bullet-icon {
+        color: #2563eb;
+        margin-right: 1rem;
+        margin-top: 0.2rem;
+      }
+      .column-divider {
+        width: 1px;
+        background-color: #cbd5e1;
+        margin: 0 1.5rem;
+      }
+      .footer {
+        background-color: #e2e8f0;
+        padding: 0.75rem 2.5rem;
+        font-size: 0.9rem;
+        color: #64748b;
+        display: flex;
+        justify-content: space-between;
+      }
+      .nav-buttons {
+        position: absolute;
+        top: 50%;
+        left: -88px;
+        right: -88px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+      .nav-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 9999px;
+        border: 2px solid #2563eb;
+        color: #2563eb;
+        background-color: white;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+        transition: background-color 0.2s ease, color 0.2s ease;
+        pointer-events: auto;
+      }
+      .nav-button:hover {
+        background-color: #2563eb;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="presentation-wrapper">
+      <div class="slide-container">
+        <div class="header">
+          <h1 class="title text-3xl">Overall Impact</h1>
+        </div>
+        <div class="content">
+          <div class="flex">
+            <div class="column">
+              <h2 class="column-title text-2xl mb-4">Business Impact</h2>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-users text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-base">Increased student engagement in live classes</p>
+                </div>
+              </div>
+             
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-paint-brush text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Stronger brand perception through redesigned UI
+                  </p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-tachometer-alt text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-base">Faster website and app performance</p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-video text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    More reliable video calling and real-time features
+                  </p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-code text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Modernized codebase enables maintainability
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="column-divider"></div>
+            <div class="column">
+              <h2 class="column-title text-2xl mb-4">Technical Impact</h2>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fab fa-react text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Migrated RN app to 0.82.1 (current best practices)
+                  </p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-layer-group text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-base">Built reusable design systems (app and web)</p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-puzzle-piece text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-base">Refactored modules into scalable components</p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-exchange-alt text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-base">Standardized API flows</p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-tablet-alt text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Improved responsiveness across web &amp; app
+                  </p>
+                </div>
+              </div>
+              <div class="bullet-item">
+                <div class="bullet-icon">
+                  <i class="fas fa-chart-bar text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-base">
+                    Site performance score improved (50 → 75)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer">
+          <p>SISYA – Master Performance Report</p>
+          <p>Nanaji Gundapu | React Native Developer</p>
+        </div>
+      </div>
+      <div class="nav-buttons">
+        <a
+          class="nav-button"
+          href="ui-comparison-2.html"
+          title="Previous slide"
+          data-dir="prev"
+          data-target="ui-comparison-2.html"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </a>
+        <a
+          class="nav-button"
+          href="summary.html"
+          title="Next slide"
+          data-dir="next"
+          data-target="summary.html"
+        >
+          <i class="fas fa-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function navigate(direction) {
+          const link = document.querySelector(
+            `.nav-button[data-dir="${direction}"]`
+          );
+          if (!link || link.classList.contains("is-disabled")) {
+            return;
+          }
+          const target = link.dataset.target || link.getAttribute("href");
+          if (target && target !== "#") {
+            window.location.href = target;
+          }
+        }
+
+        window.addEventListener("keydown", (event) => {
+          if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            navigate("prev");
+          } else if (event.key === "ArrowRight") {
+            event.preventDefault();
+            navigate("next");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
+

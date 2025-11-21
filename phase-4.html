@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phase 4 - Complete Website Development</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Poppins", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #e2e8f0;
+      }
+      .presentation-wrapper {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        display: flex;
+        flex-direction: column;
+        background-color: #f8fafc;
+        color: #334155;
+      }
+      .header {
+        background-color: #2563eb;
+        padding: 1.5rem 2.5rem;
+        color: white;
+      }
+      .title {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+      }
+      .content {
+        flex: 1;
+        padding: 2rem 3rem;
+      }
+      .bullet-item {
+        display: flex;
+        margin-bottom: 1rem;
+        align-items: flex-start;
+      }
+      .bullet-icon {
+        color: #2563eb;
+        margin-right: 1rem;
+        margin-top: 0.2rem;
+        min-width: 1.5rem;
+        text-align: center;
+      }
+      .footer {
+        background-color: #e2e8f0;
+        padding: 0.75rem 2.5rem;
+        font-size: 0.9rem;
+        color: #64748b;
+        display: flex;
+        justify-content: space-between;
+      }
+      .section-title {
+        font-weight: 600;
+        color: #2563eb;
+        margin-bottom: 0.5rem;
+      }
+      .date-tag {
+        background-color: rgba(37, 99, 235, 0.1);
+        color: #2563eb;
+        padding: 0.25rem 0.75rem;
+        border-radius: 9999px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        display: inline-block;
+        margin-left: 0.75rem;
+      }
+      .nav-buttons {
+        position: absolute;
+        top: 50%;
+        left: -88px;
+        right: -88px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+      .nav-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 9999px;
+        border: 2px solid #2563eb;
+        color: #2563eb;
+        background-color: white;
+        box-shadow: 0 10px 25px rgba(37, 99, 235, 0.15);
+        transition: background-color 0.2s ease, color 0.2s ease;
+        pointer-events: auto;
+      }
+      .nav-button:hover {
+        background-color: #2563eb;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="presentation-wrapper">
+      <div class="slide-container">
+        <div class="header">
+          <h1 class="title text-3xl">
+            Phase 4 — Complete Website Development
+            <span class="date-tag">Oct–Nov 2025</span>
+          </h1>
+        </div>
+        <div class="content">
+          <div class="grid grid-cols-2 gap-x-8">
+            <div>
+              <div class="mb-4">
+                <h3 class="section-title">Major Modules Built</h3>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-th text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">
+                      40+ courses components with syllabus &amp; chapters
+                    </p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-credit-card text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">
+                      Razorpay payment integration &amp; lead registration
+                    </p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-chalkboard-teacher text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">Teachers info, testimonials, reviews</p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-newspaper text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">Merito, News, Quick Links, Career, Contact</p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-blog text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">
+                      Blogs with comments, replies, likes, read count
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <h3 class="section-title">Landing Pages</h3>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-rocket text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">10x Booster Course (PHP → Next.js migration)</p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-calendar-alt text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">3-Day Learning Program landing page</p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-graduation-cap text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">
+                      10th Board Landing with 6 new components
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="mb-4">
+                <h3 class="section-title">SIP Landing Page (Full Development)</h3>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-list text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">
+                      Complete sections: Hero, Breadcrumb, Collaborative
+                      Learning, Vision &amp; Mission, Program Highlights, Teaching &amp;
+                      Learning
+                    </p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-users text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">
+                      Best Academic Team, Challenges, Advantage sections
+                    </p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-map-marker-alt text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">
+                      Appointment Modal with live location integration
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="mb-4">
+                <h3 class="section-title">Localization &amp; UI Improvements</h3>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-language text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">Full  website development</p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-paint-brush text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">
+                      Navbar &amp; mobile menu redesign, updated Material components,
+                      improved review cards
+                    </p>
+                  </div>
+                </div>
+                <div class="bullet-item">
+                  <div class="bullet-icon">
+                    <i class="fas fa-tachometer-alt text-lg"></i>
+                  </div>
+                  <div>
+                    <p class="text-base">
+                      Performance score improved:
+                      <span class="text-red-500 line-through">50</span> →
+                      <span class="text-green-600 font-semibold">75</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 flex justify-center space-x-6">
+            <div class="flex flex-col items-center">
+              <i class="fab fa-react text-3xl text-blue-500 mb-1"></i>
+              <p class="text-xs font-medium">Next.js</p>
+            </div>
+            <div class="flex flex-col items-center">
+              <i class="fab fa-css3-alt text-3xl text-blue-400 mb-1"></i>
+              <p class="text-xs font-medium">Tailwind</p>
+            </div>
+            <div class="flex flex-col items-center">
+              <i class="fas fa-globe text-3xl text-green-500 mb-1"></i>
+              <p class="text-xs font-medium">Multilingual</p>
+            </div>
+            <div class="flex flex-col items-center">
+              <i class="fas fa-credit-card text-3xl text-purple-500 mb-1"></i>
+              <p class="text-xs font-medium">Razorpay</p>
+            </div>
+            <div class="flex flex-col items-center">
+              <i class="fas fa-mobile-alt text-3xl text-gray-700 mb-1"></i>
+              <p class="text-xs font-medium">Responsive</p>
+            </div>
+            <div class="flex flex-col items-center">
+              <i class="fas fa-bolt text-3xl text-yellow-500 mb-1"></i>
+              <p class="text-xs font-medium">Performance</p>
+            </div>
+          </div>
+        </div>
+        <div class="footer">
+          <p>SISYA – Master Performance Report</p>
+          <p>Nanaji Gundapu | React Native Developer</p>
+        </div>
+      </div>
+      <div class="nav-buttons">
+        <a
+          class="nav-button"
+          href="phase-3.html"
+          title="Previous slide"
+          data-dir="prev"
+          data-target="phase-3.html"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </a>
+        <a
+          class="nav-button"
+          href="phase-5.html"
+          title="Next slide"
+          data-dir="next"
+          data-target="phase-5.html"
+        >
+          <i class="fas fa-chevron-right"></i>
+        </a>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function navigate(direction) {
+          const link = document.querySelector(
+            `.nav-button[data-dir="${direction}"]`
+          );
+          if (!link || link.classList.contains("is-disabled")) {
+            return;
+          }
+          const target = link.dataset.target || link.getAttribute("href");
+          if (target && target !== "#") {
+            window.location.href = target;
+          }
+        }
+
+        window.addEventListener("keydown", (event) => {
+          if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            navigate("prev");
+          } else if (event.key === "ArrowRight") {
+            event.preventDefault();
+            navigate("next");
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
+
